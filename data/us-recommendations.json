@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T21:42:39.560Z",
+  "updatedAt": "2026-12-05T03:10:19.630Z",
   "source": "github-actions",
   "count": 200,
   "withReport": 48,
@@ -133,8 +133,8 @@
       "sector": "Yarı İletken Ekip.",
       "industry": "Semiconductor Equipment & Materials",
       "pos52w": 0.317,
-      "upside12m": 56.6,
-      "targetMean": 2072.3,
+      "upside12m": 56.56,
+      "targetMean": 2071.86,
       "recommendationKey": "strong_buy",
       "numAnalysts": 16,
       "revenueGrowth": 55.2,
@@ -1165,7 +1165,7 @@
       "fcfMargin": 28.9,
       "dividendYield": 0,
       "forwardPE": 20.38,
-      "trailingPE": 426.41,
+      "trailingPE": 413.48,
       "priceToBook": 37.78,
       "score": 78,
       "signal": "AL",
@@ -2941,7 +2941,7 @@
       "fcfMargin": null,
       "dividendYield": 2.7,
       "forwardPE": 9.05,
-      "trailingPE": 11.41,
+      "trailingPE": 11.17,
       "priceToBook": 1.19,
       "score": 62,
       "signal": "TUT",
@@ -3290,38 +3290,89 @@
       "report": null
     },
     {
-      "ticker": "C",
-      "price": 116.59,
+      "ticker": "LLY",
+      "price": 1424.07,
       "currency": "USD",
-      "changePct": -0.88,
-      "marketCap": 192980287488,
-      "sector": "Bankacılık",
-      "industry": "Banks - Diversified",
-      "pos52w": 0.317,
-      "upside12m": 28.19,
-      "targetMean": 149.46,
+      "changePct": 2.38,
+      "marketCap": 1268483227648,
+      "sector": "İlaç",
+      "industry": "Drug Manufacturers - General",
+      "pos52w": 0.918,
+      "upside12m": 4.76,
+      "targetMean": 1491.92,
       "recommendationKey": "buy",
-      "numAnalysts": 23,
-      "revenueGrowth": 8,
-      "revenue3yCagr": 4.2,
-      "profitMargins": 23.21,
-      "netDebtToEbitda": null,
-      "fcfMargin": null,
-      "dividendYield": 2.28,
-      "forwardPE": 8.86,
-      "trailingPE": 11.51,
-      "priceToBook": 1.01,
+      "numAnalysts": 29,
+      "revenueGrowth": 38.6,
+      "revenue3yCagr": 31.69,
+      "profitMargins": 31.9,
+      "netDebtToEbitda": 0.96,
+      "fcfMargin": 10.81,
+      "dividendYield": 0.5,
+      "forwardPE": 27.88,
+      "trailingPE": 46.22,
+      "priceToBook": 31.52,
       "score": 60,
       "signal": "TUT",
-      "wtSignal": "AL",
+      "wtSignal": null,
       "wtCrossSignal": "AL",
-      "stSignal": "SAT",
-      "name": "Citigroup",
+      "stSignal": "AL",
+      "name": "Eli Lilly",
       "indices": [
         "SPX"
       ],
-      "hasReport": false,
-      "report": null
+      "hasReport": true,
+      "report": {
+        "asOf": "FY2025 yıllık rapor verilerine dayalı, yaklaşık",
+        "segments": [
+          {
+            "name": "Kardiyometabolik (obezite ve diyabet ilaçları)",
+            "sharePct": 58,
+            "note": "Büyümenin ezici çoğunluğu buradan; talep arzın önünde"
+          },
+          {
+            "name": "Onkoloji",
+            "sharePct": 18,
+            "note": "İkinci büyük terapötik alan"
+          },
+          {
+            "name": "İmmünoloji + nöroloji + diğer",
+            "sharePct": 24,
+            "note": "Alzheimer tedavisi dahil; portföyü çeşitlendiriyor"
+          }
+        ],
+        "competitors": [
+          "Novo Nordisk",
+          "Pfizer",
+          "Merck & Co",
+          "AbbVie",
+          "Amgen"
+        ],
+        "moat": [
+          {
+            "title": "Obezite/diyabet franchise'ı ve üretim kapasitesi",
+            "desc": "Etkinliği kanıtlanmış ilaç portföyüne ek olarak, peptit üretim kapasitesine yapılan devasa yatırım rakiplerin kısa vadede kapatamayacağı bir arz avantajı yaratıyor — bu pazarda kısıt talep değil kapasite."
+          },
+          {
+            "title": "Ar-Ge boru hattı derinliği",
+            "desc": "Aynı terapötik alanda ardışık kuşak ilaçları geliştirebilmesi, mevcut ürünün patent ömrü dolmadan yerine geçecek adayı hazırlamasını sağlıyor."
+          }
+        ],
+        "strengths": [
+          "Gelir büyümesi bu listenin en yüksekleri arasında ve 3 yıllık bileşik büyüme de olağanüstü seviyede",
+          "Obezite pazarı hâlâ erken evrede; penetrasyon arttıkça talep tabanı genişlemeye devam ediyor",
+          "Üretim kapasitesi yatırımı arz kısıtını çözdükçe gelir dönüşümü hızlanıyor"
+        ],
+        "risks": [
+          "Gelirin çok büyük kısmı tek bir terapötik alanda yoğunlaşmış; bu alanda etkinlik/güvenlik kaynaklı olumsuz bir gelişme orantısız etki yaratır",
+          "Novo Nordisk ile doğrudan rekabet ve yeni oral formülasyonlar fiyatlama gücünü aşındırabilir",
+          "ABD'de ilaç fiyatlaması politik baskı altında; kamu programlarında fiyat müzakeresi bu franchise'ı doğrudan hedefliyor"
+        ],
+        "verdict": "Büyüme profili bu listede eşi olmayan bir seviyede ve üretim kapasitesi yatırımı arz kısıtını çözdükçe bunun sürmesi muhtemel. Değerleme yüksek ama büyümeyle desteklenmiş durumda. Asıl kırılganlık çeşitlilik eksikliği: gelirin ezici çoğunluğu tek bir terapötik alandan geldiği için fiyatlama baskısı ya da klinik bir sürpriz, çeşitlendirilmiş bir ilaç şirketine göre çok daha sert etki yaratır.",
+        "revenue3yNote": "Gelir 86.5 Mr$ (son 12 ay, 30.09.2026'da biten dönem); yıllık büyüme %38.6, 3 yıllık bileşik büyüme %31.7 (FY2022→FY2025 yıllık tabloları). Son yıl 3 yıllık ortalamanın 6.9 puan ÜSTÜNDE — hızlanma.",
+        "marginNote": "Net kâr marjı %31.9 (≈ 27.6 Mr$ net kâr); EBITDA marjı %53.8.",
+        "balanceNote": "Net borç 44.6 Mr$ (borç 49.5 Mr$, nakit 4.9 Mr$); Net Borç/EBITDA 0.96x — rahat seviye.",
+        "fcfNote": "FCF 9.3 Mr$, marj %10.8; net kârın %33.9'i nakde dönüyor — dönüşüm ZAYIF, muhasebe kârı nakit üretiminin belirgin önünde. İşletme nakit akışıyla arasındaki 21.3 Mr$ fark yatırım/capex kalemi."
+      }
     },
     {
       "ticker": "USB",
@@ -3458,91 +3509,6 @@
       "report": null
     },
     {
-      "ticker": "LLY",
-      "price": 1424.07,
-      "currency": "USD",
-      "changePct": 2.38,
-      "marketCap": 1268483227648,
-      "sector": "İlaç",
-      "industry": "Drug Manufacturers - General",
-      "pos52w": 0.918,
-      "upside12m": 4.11,
-      "targetMean": 1482.65,
-      "recommendationKey": "buy",
-      "numAnalysts": 29,
-      "revenueGrowth": 38.6,
-      "revenue3yCagr": 31.69,
-      "profitMargins": 31.9,
-      "netDebtToEbitda": 0.96,
-      "fcfMargin": 10.81,
-      "dividendYield": 0.5,
-      "forwardPE": 27.88,
-      "trailingPE": 46.22,
-      "priceToBook": 31.52,
-      "score": 59,
-      "signal": "TUT",
-      "wtSignal": null,
-      "wtCrossSignal": "AL",
-      "stSignal": "AL",
-      "name": "Eli Lilly",
-      "indices": [
-        "SPX"
-      ],
-      "hasReport": true,
-      "report": {
-        "asOf": "FY2025 yıllık rapor verilerine dayalı, yaklaşık",
-        "segments": [
-          {
-            "name": "Kardiyometabolik (obezite ve diyabet ilaçları)",
-            "sharePct": 58,
-            "note": "Büyümenin ezici çoğunluğu buradan; talep arzın önünde"
-          },
-          {
-            "name": "Onkoloji",
-            "sharePct": 18,
-            "note": "İkinci büyük terapötik alan"
-          },
-          {
-            "name": "İmmünoloji + nöroloji + diğer",
-            "sharePct": 24,
-            "note": "Alzheimer tedavisi dahil; portföyü çeşitlendiriyor"
-          }
-        ],
-        "competitors": [
-          "Novo Nordisk",
-          "Pfizer",
-          "Merck & Co",
-          "AbbVie",
-          "Amgen"
-        ],
-        "moat": [
-          {
-            "title": "Obezite/diyabet franchise'ı ve üretim kapasitesi",
-            "desc": "Etkinliği kanıtlanmış ilaç portföyüne ek olarak, peptit üretim kapasitesine yapılan devasa yatırım rakiplerin kısa vadede kapatamayacağı bir arz avantajı yaratıyor — bu pazarda kısıt talep değil kapasite."
-          },
-          {
-            "title": "Ar-Ge boru hattı derinliği",
-            "desc": "Aynı terapötik alanda ardışık kuşak ilaçları geliştirebilmesi, mevcut ürünün patent ömrü dolmadan yerine geçecek adayı hazırlamasını sağlıyor."
-          }
-        ],
-        "strengths": [
-          "Gelir büyümesi bu listenin en yüksekleri arasında ve 3 yıllık bileşik büyüme de olağanüstü seviyede",
-          "Obezite pazarı hâlâ erken evrede; penetrasyon arttıkça talep tabanı genişlemeye devam ediyor",
-          "Üretim kapasitesi yatırımı arz kısıtını çözdükçe gelir dönüşümü hızlanıyor"
-        ],
-        "risks": [
-          "Gelirin çok büyük kısmı tek bir terapötik alanda yoğunlaşmış; bu alanda etkinlik/güvenlik kaynaklı olumsuz bir gelişme orantısız etki yaratır",
-          "Novo Nordisk ile doğrudan rekabet ve yeni oral formülasyonlar fiyatlama gücünü aşındırabilir",
-          "ABD'de ilaç fiyatlaması politik baskı altında; kamu programlarında fiyat müzakeresi bu franchise'ı doğrudan hedefliyor"
-        ],
-        "verdict": "Büyüme profili bu listede eşi olmayan bir seviyede ve üretim kapasitesi yatırımı arz kısıtını çözdükçe bunun sürmesi muhtemel. Değerleme yüksek ama büyümeyle desteklenmiş durumda. Asıl kırılganlık çeşitlilik eksikliği: gelirin ezici çoğunluğu tek bir terapötik alandan geldiği için fiyatlama baskısı ya da klinik bir sürpriz, çeşitlendirilmiş bir ilaç şirketine göre çok daha sert etki yaratır.",
-        "revenue3yNote": "Gelir 86.5 Mr$ (son 12 ay, 30.09.2026'da biten dönem); yıllık büyüme %38.6, 3 yıllık bileşik büyüme %31.7 (FY2022→FY2025 yıllık tabloları). Son yıl 3 yıllık ortalamanın 6.9 puan ÜSTÜNDE — hızlanma.",
-        "marginNote": "Net kâr marjı %31.9 (≈ 27.6 Mr$ net kâr); EBITDA marjı %53.8.",
-        "balanceNote": "Net borç 44.6 Mr$ (borç 49.5 Mr$, nakit 4.9 Mr$); Net Borç/EBITDA 0.96x — rahat seviye.",
-        "fcfNote": "FCF 9.3 Mr$, marj %10.8; net kârın %33.9'i nakde dönüyor — dönüşüm ZAYIF, muhasebe kârı nakit üretiminin belirgin önünde. İşletme nakit akışıyla arasındaki 21.3 Mr$ fark yatırım/capex kalemi."
-      }
-    },
-    {
       "ticker": "VRTX",
       "price": 547.34,
       "currency": "USD",
@@ -3665,6 +3631,40 @@
         "balanceNote": "Nakit 1592.0 Mr$, borç 1335.7 Mr$. Finansal kuruluş olduğu için Net Borç/EBITDA anlamlı bir kaldıraç ölçütü değil — borç burada bir finansman kaynağı, faaliyet dışı bir yük değil; sermaye yeterliliği oranlarıyla değerlendirilmeli.",
         "fcfNote": "Serbest nakit akışı bu iş modelinde standart biçimde hesaplanmıyor (mevduat/kredi akışları işletme kalemleridir); nakit üretimi net faiz geliri ve komisyonlar üzerinden okunmalı."
       }
+    },
+    {
+      "ticker": "C",
+      "price": 116.59,
+      "currency": "USD",
+      "changePct": -0.88,
+      "marketCap": 192980287488,
+      "sector": "Bankacılık",
+      "industry": "Banks - Diversified",
+      "pos52w": 0.317,
+      "upside12m": 27.97,
+      "targetMean": 149.2,
+      "recommendationKey": "buy",
+      "numAnalysts": 23,
+      "revenueGrowth": 8,
+      "revenue3yCagr": 4.2,
+      "profitMargins": 23.21,
+      "netDebtToEbitda": null,
+      "fcfMargin": null,
+      "dividendYield": 2.28,
+      "forwardPE": 8.86,
+      "trailingPE": 11.36,
+      "priceToBook": 1.01,
+      "score": 59,
+      "signal": "TUT",
+      "wtSignal": "AL",
+      "wtCrossSignal": "AL",
+      "stSignal": "SAT",
+      "name": "Citigroup",
+      "indices": [
+        "SPX"
+      ],
+      "hasReport": false,
+      "report": null
     },
     {
       "ticker": "UBER",
@@ -3843,8 +3843,8 @@
       "sector": "Enerji",
       "industry": "Oil & Gas Integrated",
       "pos52w": 0.731,
-      "upside12m": 14.46,
-      "targetMean": 243,
+      "upside12m": 14.67,
+      "targetMean": 243.46,
       "recommendationKey": "buy",
       "numAnalysts": 24,
       "revenueGrowth": 34.8,
@@ -3853,7 +3853,7 @@
       "netDebtToEbitda": 0.36,
       "fcfMargin": 11.51,
       "dividendYield": 3.35,
-      "forwardPE": 12.88,
+      "forwardPE": 12.86,
       "trailingPE": 15.83,
       "priceToBook": 2.13,
       "score": 57,
@@ -4444,7 +4444,7 @@
       "fcfMargin": 1.93,
       "dividendYield": 0,
       "forwardPE": 38.87,
-      "trailingPE": 116.18,
+      "trailingPE": 118.05,
       "priceToBook": 7.94,
       "score": 53,
       "signal": "TUT",
@@ -4802,7 +4802,7 @@
       "fcfMargin": 39.77,
       "dividendYield": 3.99,
       "forwardPE": 34.31,
-      "trailingPE": 16.81,
+      "trailingPE": 16.79,
       "priceToBook": 18.54,
       "score": 52,
       "signal": "TUT",
@@ -4815,6 +4815,97 @@
       ],
       "hasReport": false,
       "report": null
+    },
+    {
+      "ticker": "QCOM",
+      "price": 161.97,
+      "currency": "USD",
+      "changePct": -4.18,
+      "marketCap": 173307904000,
+      "sector": "Yarı İletken",
+      "industry": "Semiconductors",
+      "pos52w": 0.29,
+      "upside12m": 14.48,
+      "targetMean": 185.43,
+      "recommendationKey": "hold",
+      "numAnalysts": 28,
+      "revenueGrowth": -8.4,
+      "revenue3yCagr": 6.46,
+      "profitMargins": 31.61,
+      "netDebtToEbitda": 0.78,
+      "fcfMargin": 21.12,
+      "dividendYield": 2.18,
+      "forwardPE": 13.34,
+      "trailingPE": 12.75,
+      "priceToBook": 5.71,
+      "score": 51,
+      "signal": "TUT",
+      "wtSignal": null,
+      "wtCrossSignal": "SAT",
+      "stSignal": "SAT",
+      "name": "Qualcomm",
+      "indices": [
+        "NDX",
+        "SPX"
+      ],
+      "hasReport": true,
+      "report": {
+        "asOf": "FY2025 yıllık rapor verilerine dayalı, yaklaşık",
+        "segments": [
+          {
+            "name": "QCT — El cihazları (akıllı telefon çipleri)",
+            "sharePct": 63,
+            "note": "Gelirin ana gövdesi; müşteri yoğunlaşması yüksek"
+          },
+          {
+            "name": "QCT — Otomotiv",
+            "sharePct": 12,
+            "note": "En hızlı büyüyen kol; dijital kokpit ve ADAS"
+          },
+          {
+            "name": "QCT — Nesnelerin İnterneti",
+            "sharePct": 12,
+            "note": "Endüstriyel ve tüketici uç birimleri"
+          },
+          {
+            "name": "QTL — Lisanslama",
+            "sharePct": 13,
+            "note": "Küçük ama çok yüksek marjlı; patent portföyünden gelen telif"
+          }
+        ],
+        "competitors": [
+          "MediaTek",
+          "Apple (kendi modemi)",
+          "Samsung (Exynos)",
+          "NVIDIA (otomotivde)",
+          "Broadcom"
+        ],
+        "moat": [
+          {
+            "title": "Temel patent portföyü",
+            "desc": "Hücresel bağlantı standartlarındaki temel patentler, çipi kimden alırsa alsın üreticiden telif alınmasını sağlıyor; bu gelir donanım rekabetinden bağımsız."
+          },
+          {
+            "title": "Sistem entegrasyonu derinliği",
+            "desc": "Modem, işlemci ve güç yönetimini tek pakette optimize etme yeteneği; telefon üreticisi için doğrulama süresini kısaltıyor ve alternatife geçişi maliyetli kılıyor."
+          }
+        ],
+        "strengths": [
+          "Lisans geliri donanım döngüsünden bağımsız, çok yüksek marjlı bir taban sağlıyor",
+          "Otomotiv kolu hızlı büyüyor ve telefon bağımlılığını azaltma stratejisinin somut ayağı",
+          "Nakde dönüşüm güçlü ve bilanço rahat"
+        ],
+        "risks": [
+          "Gelir son 12 ayda daralmış — telefon pazarındaki durgunluk doğrudan yansıyor",
+          "En büyük müşterisinin kendi modemine geçiş süreci gelirde yapısal bir boşluk yaratma riski taşıyor",
+          "Lisanslama modeli düzenleyici ve hukuki itirazlara açık; telif oranlarındaki bir gerileme en kârlı kolu doğrudan vurur"
+        ],
+        "verdict": "Lisans geliri ve otomotiv çeşitlendirmesi gerçek güçler, değerleme de mütevazı. Ancak tezin merkezinde tek bir soru var: en büyük müşterinin kendi çipine geçişi ne kadar hızlı ve tam olacak. Bu geçiş öngörülenden hızlı ilerlerse otomotiv büyümesi boşluğu kapatmaya yetmez; yavaş ilerlerse mevcut çarpan ucuz kalır.",
+        "revenue3yNote": "Gelir 43.1 Mr$ (son 12 ay, 27.09.2026'da biten dönem); yıllık büyüme %-8.4, 3 yıllık bileşik büyüme %6.5 (FY2023→FY2026 yıllık tabloları). Son yıl 3 yıllık ortalamanın 14.9 puan ALTINDA — yavaşlama.",
+        "marginNote": "Net kâr marjı %31.6 (≈ 13.6 Mr$ net kâr); EBITDA marjı %24.6.",
+        "balanceNote": "Net borç 8.3 Mr$ (borç 16.0 Mr$, nakit 7.7 Mr$); Net Borç/EBITDA 0.78x — rahat seviye.",
+        "fcfNote": "FCF 9.1 Mr$, marj %21.1; net kârın %66.8'i nakde dönüyor — dönüşüm makul ama tam değil. İşletme nakit akışıyla arasındaki 2.0 Mr$ fark yatırım/capex kalemi."
+      }
     },
     {
       "ticker": "ALGN",
@@ -5005,97 +5096,6 @@
       ],
       "hasReport": false,
       "report": null
-    },
-    {
-      "ticker": "QCOM",
-      "price": 161.97,
-      "currency": "USD",
-      "changePct": -4.18,
-      "marketCap": 173307904000,
-      "sector": "Yarı İletken",
-      "industry": "Semiconductors",
-      "pos52w": 0.29,
-      "upside12m": 14.37,
-      "targetMean": 185.25,
-      "recommendationKey": "hold",
-      "numAnalysts": 28,
-      "revenueGrowth": -8.4,
-      "revenue3yCagr": 6.46,
-      "profitMargins": 31.61,
-      "netDebtToEbitda": 0.78,
-      "fcfMargin": 21.12,
-      "dividendYield": 2.18,
-      "forwardPE": 13.3,
-      "trailingPE": 12.57,
-      "priceToBook": 5.71,
-      "score": 50,
-      "signal": "TUT",
-      "wtSignal": null,
-      "wtCrossSignal": "SAT",
-      "stSignal": "SAT",
-      "name": "Qualcomm",
-      "indices": [
-        "NDX",
-        "SPX"
-      ],
-      "hasReport": true,
-      "report": {
-        "asOf": "FY2025 yıllık rapor verilerine dayalı, yaklaşık",
-        "segments": [
-          {
-            "name": "QCT — El cihazları (akıllı telefon çipleri)",
-            "sharePct": 63,
-            "note": "Gelirin ana gövdesi; müşteri yoğunlaşması yüksek"
-          },
-          {
-            "name": "QCT — Otomotiv",
-            "sharePct": 12,
-            "note": "En hızlı büyüyen kol; dijital kokpit ve ADAS"
-          },
-          {
-            "name": "QCT — Nesnelerin İnterneti",
-            "sharePct": 12,
-            "note": "Endüstriyel ve tüketici uç birimleri"
-          },
-          {
-            "name": "QTL — Lisanslama",
-            "sharePct": 13,
-            "note": "Küçük ama çok yüksek marjlı; patent portföyünden gelen telif"
-          }
-        ],
-        "competitors": [
-          "MediaTek",
-          "Apple (kendi modemi)",
-          "Samsung (Exynos)",
-          "NVIDIA (otomotivde)",
-          "Broadcom"
-        ],
-        "moat": [
-          {
-            "title": "Temel patent portföyü",
-            "desc": "Hücresel bağlantı standartlarındaki temel patentler, çipi kimden alırsa alsın üreticiden telif alınmasını sağlıyor; bu gelir donanım rekabetinden bağımsız."
-          },
-          {
-            "title": "Sistem entegrasyonu derinliği",
-            "desc": "Modem, işlemci ve güç yönetimini tek pakette optimize etme yeteneği; telefon üreticisi için doğrulama süresini kısaltıyor ve alternatife geçişi maliyetli kılıyor."
-          }
-        ],
-        "strengths": [
-          "Lisans geliri donanım döngüsünden bağımsız, çok yüksek marjlı bir taban sağlıyor",
-          "Otomotiv kolu hızlı büyüyor ve telefon bağımlılığını azaltma stratejisinin somut ayağı",
-          "Nakde dönüşüm güçlü ve bilanço rahat"
-        ],
-        "risks": [
-          "Gelir son 12 ayda daralmış — telefon pazarındaki durgunluk doğrudan yansıyor",
-          "En büyük müşterisinin kendi modemine geçiş süreci gelirde yapısal bir boşluk yaratma riski taşıyor",
-          "Lisanslama modeli düzenleyici ve hukuki itirazlara açık; telif oranlarındaki bir gerileme en kârlı kolu doğrudan vurur"
-        ],
-        "verdict": "Lisans geliri ve otomotiv çeşitlendirmesi gerçek güçler, değerleme de mütevazı. Ancak tezin merkezinde tek bir soru var: en büyük müşterinin kendi çipine geçişi ne kadar hızlı ve tam olacak. Bu geçiş öngörülenden hızlı ilerlerse otomotiv büyümesi boşluğu kapatmaya yetmez; yavaş ilerlerse mevcut çarpan ucuz kalır.",
-        "revenue3yNote": "Gelir 43.1 Mr$ (son 12 ay, 27.09.2026'da biten dönem); yıllık büyüme %-8.4, 3 yıllık bileşik büyüme %6.5 (FY2023→FY2026 yıllık tabloları). Son yıl 3 yıllık ortalamanın 14.9 puan ALTINDA — yavaşlama.",
-        "marginNote": "Net kâr marjı %31.6 (≈ 13.6 Mr$ net kâr); EBITDA marjı %24.6.",
-        "balanceNote": "Net borç 8.3 Mr$ (borç 16.0 Mr$, nakit 7.7 Mr$); Net Borç/EBITDA 0.78x — rahat seviye.",
-        "fcfNote": "FCF 9.1 Mr$, marj %21.1; net kârın %66.8'i nakde dönüyor — dönüşüm makul ama tam değil. İşletme nakit akışıyla arasındaki 2.0 Mr$ fark yatırım/capex kalemi."
-      }
     },
     {
       "ticker": "ADP",
@@ -5728,7 +5728,7 @@
       "fcfMargin": 18.6,
       "dividendYield": 1.18,
       "forwardPE": 23.57,
-      "trailingPE": 11.37,
+      "trailingPE": 11.54,
       "priceToBook": 3.29,
       "score": 45,
       "signal": "TUT",
@@ -6344,7 +6344,7 @@
       "fcfMargin": 8.05,
       "dividendYield": 1.7,
       "forwardPE": 19.88,
-      "trailingPE": 22,
+      "trailingPE": 22.2,
       "priceToBook": 3.73,
       "score": 42,
       "signal": "İZLE",
@@ -7009,7 +7009,7 @@
       "fcfMargin": 14.4,
       "dividendYield": 2.74,
       "forwardPE": 16.17,
-      "trailingPE": 17.85,
+      "trailingPE": 18.93,
       "priceToBook": 4.84,
       "score": 38,
       "signal": "İZLE",
@@ -7762,8 +7762,8 @@
       "sector": "Otomotiv/Enerji",
       "industry": "Auto Manufacturers",
       "pos52w": 0.562,
-      "upside12m": 2.76,
-      "targetMean": 421.98,
+      "upside12m": 2.94,
+      "targetMean": 422.71,
       "recommendationKey": "buy",
       "numAnalysts": 41,
       "revenueGrowth": -0.2,
@@ -7772,7 +7772,7 @@
       "netDebtToEbitda": -2.84,
       "fcfMargin": 5.03,
       "dividendYield": 0,
-      "forwardPE": 189.78,
+      "forwardPE": 189.68,
       "trailingPE": 451.26,
       "priceToBook": 18.18,
       "score": 34,
@@ -7996,7 +7996,7 @@
       "fcfMargin": 17.68,
       "dividendYield": 2.46,
       "forwardPE": 20.43,
-      "trailingPE": 21.24,
+      "trailingPE": 23.09,
       "priceToBook": 7.2,
       "score": 32,
       "signal": "İZLE",
@@ -8455,7 +8455,7 @@
       "fcfMargin": 7.11,
       "dividendYield": 2.1,
       "forwardPE": 18.81,
-      "trailingPE": 19.96,
+      "trailingPE": 20.09,
       "priceToBook": null,
       "score": 29,
       "signal": "İZLE",
@@ -8563,8 +8563,8 @@
       "sector": "Altyapı/İnşaat",
       "industry": "Engineering & Construction",
       "pos52w": 0.49,
-      "upside12m": 11.17,
-      "targetMean": 67.95,
+      "upside12m": 11.16,
+      "targetMean": 67.94,
       "recommendationKey": "hold",
       "numAnalysts": 3,
       "revenueGrowth": 5.2,
@@ -8878,7 +8878,7 @@
       "fcfMargin": 6.85,
       "dividendYield": 5.51,
       "forwardPE": 14.72,
-      "trailingPE": 22.69,
+      "trailingPE": 22.95,
       "priceToBook": 6.76,
       "score": 27,
       "signal": "İZLE",
@@ -9065,8 +9065,8 @@
       "sector": "İçecek Şişeleme",
       "industry": "Beverages - Non-Alcoholic",
       "pos52w": 0.965,
-      "upside12m": -4.33,
-      "targetMean": 115.77,
+      "upside12m": -4.34,
+      "targetMean": 115.76,
       "recommendationKey": "buy",
       "numAnalysts": 12,
       "revenueGrowth": 4.4,
@@ -9133,8 +9133,8 @@
       "sector": "Otomotiv",
       "industry": "Auto Manufacturers",
       "pos52w": 0.138,
-      "upside12m": 24.91,
-      "targetMean": 14.96,
+      "upside12m": 25.78,
+      "targetMean": 15.07,
       "recommendationKey": "buy",
       "numAnalysts": 19,
       "revenueGrowth": -2,
@@ -9143,7 +9143,7 @@
       "netDebtToEbitda": 17.91,
       "fcfMargin": -3.31,
       "dividendYield": 5.3,
-      "forwardPE": 6.42,
+      "forwardPE": 6.41,
       "trailingPE": null,
       "priceToBook": 1.3,
       "score": 24,
