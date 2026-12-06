@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T17:56:41.155Z",
+  "updatedAt": "2026-12-06T00:00:36.051Z",
   "source": "github-actions",
   "count": 104,
   "withAnalyst": 57,
@@ -1780,7 +1780,7 @@
       "targetLow": 278,
       "recommendationKey": "buy",
       "numAnalysts": 14,
-      "forwardPE": 8.36,
+      "forwardPE": 8.1,
       "revenueGrowth": 65.7,
       "score": 58,
       "signal": "TUT",
