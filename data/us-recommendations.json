@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T02:41:46.199Z",
+  "updatedAt": "2026-12-16T06:49:49.869Z",
   "source": "github-actions",
   "count": 200,
   "withReport": 48,
@@ -47,8 +47,8 @@
       "sector": "Yarı İletken Ekip.",
       "industry": "Semiconductor Equipment & Materials",
       "pos52w": 0.265,
-      "upside12m": 55.79,
-      "targetMean": 1981.61,
+      "upside12m": 55.65,
+      "targetMean": 1979.91,
       "recommendationKey": "strong_buy",
       "numAnalysts": 16,
       "revenueGrowth": 55.2,
@@ -1206,8 +1206,8 @@
       "sector": "Yazılım",
       "industry": "Software - Application",
       "pos52w": 0.388,
-      "upside12m": 75.17,
-      "targetMean": 216.44,
+      "upside12m": 73.66,
+      "targetMean": 214.57,
       "recommendationKey": "buy",
       "numAnalysts": 32,
       "revenueGrowth": 23.7,
@@ -1544,6 +1544,40 @@
       "report": null
     },
     {
+      "ticker": "APP",
+      "price": 432.54,
+      "currency": "USD",
+      "changePct": 0.14,
+      "marketCap": 143310061568,
+      "sector": "AdTech/Mobil",
+      "industry": "Advertising Agencies",
+      "pos52w": 0.404,
+      "upside12m": 10.11,
+      "targetMean": 476.29,
+      "recommendationKey": "buy",
+      "numAnalysts": 33,
+      "revenueGrowth": 55.5,
+      "revenue3yCagr": 24.84,
+      "profitMargins": 65.89,
+      "netDebtToEbitda": 0.06,
+      "fcfMargin": 48.87,
+      "dividendYield": 0,
+      "forwardPE": 20.61,
+      "trailingPE": 29.13,
+      "priceToBook": 43.45,
+      "score": 75,
+      "signal": "AL",
+      "wtSignal": null,
+      "wtCrossSignal": "AL",
+      "stSignal": "AL",
+      "name": "AppLovin",
+      "indices": [
+        "NDX"
+      ],
+      "hasReport": false,
+      "report": null
+    },
+    {
       "ticker": "BLK",
       "price": 1061.13,
       "currency": "USD",
@@ -1573,40 +1607,6 @@
       "name": "BlackRock",
       "indices": [
         "SPX"
-      ],
-      "hasReport": false,
-      "report": null
-    },
-    {
-      "ticker": "APP",
-      "price": 432.54,
-      "currency": "USD",
-      "changePct": 0.14,
-      "marketCap": 143310061568,
-      "sector": "AdTech/Mobil",
-      "industry": "Advertising Agencies",
-      "pos52w": 0.404,
-      "upside12m": 8.71,
-      "targetMean": 470.22,
-      "recommendationKey": "buy",
-      "numAnalysts": 33,
-      "revenueGrowth": 55.5,
-      "revenue3yCagr": 24.84,
-      "profitMargins": 65.89,
-      "netDebtToEbitda": 0.06,
-      "fcfMargin": 48.87,
-      "dividendYield": 0,
-      "forwardPE": 20.61,
-      "trailingPE": 29.13,
-      "priceToBook": 43.45,
-      "score": 74,
-      "signal": "AL",
-      "wtSignal": null,
-      "wtCrossSignal": "AL",
-      "stSignal": "AL",
-      "name": "AppLovin",
-      "indices": [
-        "NDX"
       ],
       "hasReport": false,
       "report": null
@@ -1878,8 +1878,8 @@
       "sector": "Yazılım",
       "industry": "Software - Infrastructure",
       "pos52w": 0.348,
-      "upside12m": 50.74,
-      "targetMean": 636.55,
+      "upside12m": 50.3,
+      "targetMean": 634.7,
       "recommendationKey": "strong_buy",
       "numAnalysts": 54,
       "revenueGrowth": 18.8,
@@ -2506,8 +2506,8 @@
       "sector": "Yazılım",
       "industry": "Software - Infrastructure",
       "pos52w": 0.102,
-      "upside12m": 96.12,
-      "targetMean": 212.43,
+      "upside12m": 92.47,
+      "targetMean": 208.48,
       "recommendationKey": "strong_buy",
       "numAnalysts": 40,
       "revenueGrowth": 37.6,
@@ -2516,7 +2516,7 @@
       "netDebtToEbitda": 3.51,
       "fcfMargin": -62.17,
       "dividendYield": 2.03,
-      "forwardPE": 9.94,
+      "forwardPE": 9.97,
       "trailingPE": 18.48,
       "priceToBook": 4.07,
       "score": 66,
@@ -3394,86 +3394,6 @@
       "report": null
     },
     {
-      "ticker": "CVX",
-      "price": 191.42,
-      "currency": "USD",
-      "changePct": -2.77,
-      "marketCap": 373508964352,
-      "sector": "Enerji",
-      "industry": "Oil & Gas Integrated",
-      "pos52w": 0.499,
-      "upside12m": 26.99,
-      "targetMean": 243.08,
-      "recommendationKey": "buy",
-      "numAnalysts": 25,
-      "revenueGrowth": 34.8,
-      "revenue3yCagr": -8.44,
-      "profitMargins": 11.87,
-      "netDebtToEbitda": 0.36,
-      "fcfMargin": 11.47,
-      "dividendYield": 3.62,
-      "forwardPE": 11.62,
-      "trailingPE": 14.03,
-      "priceToBook": 1.92,
-      "score": 63,
-      "signal": "TUT",
-      "wtSignal": null,
-      "wtCrossSignal": "SAT",
-      "stSignal": "SAT",
-      "name": "Chevron",
-      "indices": [
-        "SPX"
-      ],
-      "hasReport": true,
-      "report": {
-        "asOf": "FY2025 yıllık rapor verilerine dayalı, yaklaşık",
-        "segments": [
-          {
-            "name": "Upstream (arama ve üretim)",
-            "sharePct": 78,
-            "note": "Permian ve Kazakistan ağırlıklı; kârın ana kaynağı"
-          },
-          {
-            "name": "Downstream (rafineri, kimya, pazarlama)",
-            "sharePct": 22,
-            "note": "Döngüyü kısmen dengeleyen kol"
-          }
-        ],
-        "competitors": [
-          "ExxonMobil",
-          "Shell",
-          "TotalEnergies",
-          "ConocoPhillips",
-          "BP"
-        ],
-        "moat": [
-          {
-            "title": "Permian havzasındaki konumu",
-            "desc": "Havzadaki geniş ve düşük maliyetli arazi portföyü, kısa döngülü üretimle sermaye harcamasını talebe göre hızlı ayarlayabilmesini sağlıyor — uzun döngülü projelere kıyasla önemli bir esneklik."
-          },
-          {
-            "title": "Sermaye disiplini geçmişi",
-            "desc": "Döngü tepelerinde aşırı yatırımdan kaçınma konusundaki tutarlı davranışı, dip dönemlerde bilançoyu koruyor ve rakipler zayıfken satın alma yapabilmesini mümkün kılıyor."
-          }
-        ],
-        "strengths": [
-          "Kısa döngülü Permian üretimi sermaye harcamasında yüksek esneklik sağlıyor",
-          "Bilanço güçlü; düşük fiyat dönemlerinde bile temettüyü sürdürme kapasitesi var",
-          "Sermaye disiplini geçmişi, döngüsel bir sektörde yönetim kalitesine dair somut bir gösterge"
-        ],
-        "risks": [
-          "3 yıllık bileşik büyüme negatif; son yılın artışı fiyat döngüsünden kaynaklanıyor",
-          "Gelirin yoğunlaştığı bazı uluslararası varlıklar jeopolitik riske açık",
-          "Enerji geçişi uzun vadede talep tarafında yapısal belirsizlik yaratıyor"
-        ],
-        "verdict": "Sermaye disiplini ve Permian esnekliği, döngüsel bir işte yönetim kalitesinin somut göstergeleri; bilanço da temettüyü koruyacak güçte. Değerleme mütevazı görünüyor ancak bu görüntü, 3 yıllık negatif büyümenin üstüne binen döngüsel bir kâr sıçramasından geliyor. Tez, emtia fiyat varsayımından ayrı düşünülemez.",
-        "revenue3yNote": "Gelir 227.2 Mr$ (son 12 ay, 30.09.2026'da biten dönem); yıllık büyüme %34.8, 3 yıllık bileşik büyüme %-8.4 (FY2022→FY2025 yıllık tabloları). Son yıl 3 yıllık ortalamanın 43.2 puan ÜSTÜNDE — hızlanma.",
-        "marginNote": "Net kâr marjı %11.9 (≈ 27.0 Mr$ net kâr); EBITDA marjı %25.6.",
-        "balanceNote": "Net borç 20.7 Mr$ (borç 33.5 Mr$, nakit 12.8 Mr$); Net Borç/EBITDA 0.36x — rahat seviye.",
-        "fcfNote": "FCF 26.0 Mr$, marj %11.5; net kârın %96.6'i nakde dönüyor — güçlü nakde dönüşüm. İşletme nakit akışıyla arasındaki 25.9 Mr$ fark yatırım/capex kalemi."
-      }
-    },
-    {
       "ticker": "BKR",
       "price": 43.62,
       "currency": "USD",
@@ -3608,6 +3528,86 @@
       ],
       "hasReport": false,
       "report": null
+    },
+    {
+      "ticker": "CVX",
+      "price": 191.42,
+      "currency": "USD",
+      "changePct": -2.77,
+      "marketCap": 373508964352,
+      "sector": "Enerji",
+      "industry": "Oil & Gas Integrated",
+      "pos52w": 0.499,
+      "upside12m": 26.17,
+      "targetMean": 241.52,
+      "recommendationKey": "buy",
+      "numAnalysts": 25,
+      "revenueGrowth": 34.8,
+      "revenue3yCagr": -8.44,
+      "profitMargins": 11.87,
+      "netDebtToEbitda": 0.36,
+      "fcfMargin": 11.47,
+      "dividendYield": 3.62,
+      "forwardPE": 11.77,
+      "trailingPE": 14.03,
+      "priceToBook": 1.92,
+      "score": 62,
+      "signal": "TUT",
+      "wtSignal": null,
+      "wtCrossSignal": "SAT",
+      "stSignal": "SAT",
+      "name": "Chevron",
+      "indices": [
+        "SPX"
+      ],
+      "hasReport": true,
+      "report": {
+        "asOf": "FY2025 yıllık rapor verilerine dayalı, yaklaşık",
+        "segments": [
+          {
+            "name": "Upstream (arama ve üretim)",
+            "sharePct": 78,
+            "note": "Permian ve Kazakistan ağırlıklı; kârın ana kaynağı"
+          },
+          {
+            "name": "Downstream (rafineri, kimya, pazarlama)",
+            "sharePct": 22,
+            "note": "Döngüyü kısmen dengeleyen kol"
+          }
+        ],
+        "competitors": [
+          "ExxonMobil",
+          "Shell",
+          "TotalEnergies",
+          "ConocoPhillips",
+          "BP"
+        ],
+        "moat": [
+          {
+            "title": "Permian havzasındaki konumu",
+            "desc": "Havzadaki geniş ve düşük maliyetli arazi portföyü, kısa döngülü üretimle sermaye harcamasını talebe göre hızlı ayarlayabilmesini sağlıyor — uzun döngülü projelere kıyasla önemli bir esneklik."
+          },
+          {
+            "title": "Sermaye disiplini geçmişi",
+            "desc": "Döngü tepelerinde aşırı yatırımdan kaçınma konusundaki tutarlı davranışı, dip dönemlerde bilançoyu koruyor ve rakipler zayıfken satın alma yapabilmesini mümkün kılıyor."
+          }
+        ],
+        "strengths": [
+          "Kısa döngülü Permian üretimi sermaye harcamasında yüksek esneklik sağlıyor",
+          "Bilanço güçlü; düşük fiyat dönemlerinde bile temettüyü sürdürme kapasitesi var",
+          "Sermaye disiplini geçmişi, döngüsel bir sektörde yönetim kalitesine dair somut bir gösterge"
+        ],
+        "risks": [
+          "3 yıllık bileşik büyüme negatif; son yılın artışı fiyat döngüsünden kaynaklanıyor",
+          "Gelirin yoğunlaştığı bazı uluslararası varlıklar jeopolitik riske açık",
+          "Enerji geçişi uzun vadede talep tarafında yapısal belirsizlik yaratıyor"
+        ],
+        "verdict": "Sermaye disiplini ve Permian esnekliği, döngüsel bir işte yönetim kalitesinin somut göstergeleri; bilanço da temettüyü koruyacak güçte. Değerleme mütevazı görünüyor ancak bu görüntü, 3 yıllık negatif büyümenin üstüne binen döngüsel bir kâr sıçramasından geliyor. Tez, emtia fiyat varsayımından ayrı düşünülemez.",
+        "revenue3yNote": "Gelir 227.2 Mr$ (son 12 ay, 30.09.2026'da biten dönem); yıllık büyüme %34.8, 3 yıllık bileşik büyüme %-8.4 (FY2022→FY2025 yıllık tabloları). Son yıl 3 yıllık ortalamanın 43.2 puan ÜSTÜNDE — hızlanma.",
+        "marginNote": "Net kâr marjı %11.9 (≈ 27.0 Mr$ net kâr); EBITDA marjı %25.6.",
+        "balanceNote": "Net borç 20.7 Mr$ (borç 33.5 Mr$, nakit 12.8 Mr$); Net Borç/EBITDA 0.36x — rahat seviye.",
+        "fcfNote": "FCF 26.0 Mr$, marj %11.5; net kârın %96.6'i nakde dönüyor — güçlü nakde dönüşüm. İşletme nakit akışıyla arasındaki 25.9 Mr$ fark yatırım/capex kalemi."
+      }
     },
     {
       "ticker": "ADBE",
@@ -4135,8 +4135,8 @@
       "sector": "E-ticaret",
       "industry": "Internet Retail",
       "pos52w": 0.29,
-      "upside12m": 29.85,
-      "targetMean": 113.56,
+      "upside12m": 30.08,
+      "targetMean": 113.76,
       "recommendationKey": "buy",
       "numAnalysts": 33,
       "revenueGrowth": 0.1,
@@ -4806,8 +4806,8 @@
       "sector": "Bulut/YZ Altyapısı",
       "industry": "Software - Infrastructure",
       "pos52w": 0.038,
-      "upside12m": 162.12,
-      "targetMean": 108.1,
+      "upside12m": 157.86,
+      "targetMean": 106.34,
       "recommendationKey": "buy",
       "numAnalysts": 41,
       "revenueGrowth": 168.2,
@@ -6473,8 +6473,8 @@
       "sector": "Sanayi Konglomera",
       "industry": "Conglomerates",
       "pos52w": 0.676,
-      "upside12m": 9.07,
-      "targetMean": 194.43,
+      "upside12m": 8.74,
+      "targetMean": 193.84,
       "recommendationKey": "buy",
       "numAnalysts": 17,
       "revenueGrowth": 1,
@@ -6483,7 +6483,7 @@
       "netDebtToEbitda": 1.26,
       "fcfMargin": 25.24,
       "dividendYield": 1.72,
-      "forwardPE": 17.98,
+      "forwardPE": 17.99,
       "trailingPE": 26.6,
       "priceToBook": 22.32,
       "score": 45,
@@ -7724,7 +7724,7 @@
       "netDebtToEbitda": -2.84,
       "fcfMargin": 5.03,
       "dividendYield": 0,
-      "forwardPE": 169.14,
+      "forwardPE": 168.88,
       "trailingPE": 406.87,
       "priceToBook": 16.21,
       "score": 38,
@@ -8920,8 +8920,8 @@
       "sector": "Altyapı/İnşaat",
       "industry": "Engineering & Construction",
       "pos52w": 0.491,
-      "upside12m": 10.2,
-      "targetMean": 67.38,
+      "upside12m": 10.13,
+      "targetMean": 67.34,
       "recommendationKey": "hold",
       "numAnalysts": 3,
       "revenueGrowth": 5.2,
@@ -9067,8 +9067,8 @@
       "sector": "İçecek Şişeleme",
       "industry": "Beverages - Non-Alcoholic",
       "pos52w": 0.851,
-      "upside12m": 0.52,
-      "targetMean": 117.9,
+      "upside12m": 0.46,
+      "targetMean": 117.83,
       "recommendationKey": "buy",
       "numAnalysts": 12,
       "revenueGrowth": 4.4,
@@ -9111,7 +9111,7 @@
       "netDebtToEbitda": 17.91,
       "fcfMargin": -3.31,
       "dividendYield": 5.18,
-      "forwardPE": 6.13,
+      "forwardPE": 6.14,
       "trailingPE": null,
       "priceToBook": 1.23,
       "score": 27,
@@ -9133,10 +9133,10 @@
       "sector": "Gıda",
       "industry": "Packaged Foods",
       "pos52w": 0.369,
-      "upside12m": 6.5,
-      "targetMean": 25.18,
+      "upside12m": 6.46,
+      "targetMean": 25.17,
       "recommendationKey": "hold",
-      "numAnalysts": 17,
+      "numAnalysts": 18,
       "revenueGrowth": -2,
       "revenue3yCagr": -1.98,
       "profitMargins": -13.99,
