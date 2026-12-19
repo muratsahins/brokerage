@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T09:07:30.469Z",
+  "updatedAt": "2026-12-19T14:58:40.433Z",
   "source": "github-actions",
   "count": 104,
   "withAnalyst": 57,
@@ -171,7 +171,7 @@
       "currency": "TRY",
       "changePct": 2.99,
       "momentum1m": 6.02,
-      "pos52w": 0.192,
+      "pos52w": 0.187,
       "exp1m": 7.16,
       "exp3m": 23.07,
       "upside12m": 129.39,
@@ -1515,7 +1515,7 @@
       "currency": "TRY",
       "changePct": 2.24,
       "momentum1m": 5.12,
-      "pos52w": 0.61,
+      "pos52w": 0.602,
       "exp1m": 2.36,
       "exp3m": 7.25,
       "upside12m": 32.28,
@@ -2150,7 +2150,8 @@
       "buyPrice": 6004.22,
       "sellPrice": 6046.22,
       "tryPerGram": 6046.22,
-      "tryPerGramSource": "altin.in"
+      "tryPerGramSource": "altin.in",
+      "usdTry": 51.3241
     },
     {
       "symbol": "MIATK.IS",
@@ -2218,7 +2219,8 @@
       "buyPrice": 2200.75,
       "sellPrice": 2200.75,
       "tryPerGram": 2200.75,
-      "tryPerGramSource": "altin.in"
+      "tryPerGramSource": "altin.in",
+      "usdTry": 51.3241
     },
     {
       "symbol": "PA=F",
@@ -2250,7 +2252,10 @@
       "name": "Paladyum",
       "sector": "Kıymetli Maden",
       "bist": null,
-      "kind": "metal"
+      "kind": "metal",
+      "tryPerGram": 1525.52,
+      "tryPerGramSource": "spot",
+      "usdTry": 51.3241
     },
     {
       "symbol": "GENIL.IS",
@@ -2318,7 +2323,8 @@
       "buyPrice": 70.65,
       "sellPrice": 70.65,
       "tryPerGram": 70.65,
-      "tryPerGramSource": "altin.in"
+      "tryPerGramSource": "altin.in",
+      "usdTry": 51.3241
     },
     {
       "symbol": "ECILC.IS",
