@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T19:43:04.391Z",
+  "updatedAt": "2026-12-24T23:49:36.268Z",
   "source": "github-actions",
   "count": 200,
   "withReport": 48,
@@ -92,7 +92,7 @@
       "netDebtToEbitda": -0.16,
       "fcfMargin": 21.38,
       "dividendYield": 0.73,
-      "forwardPE": 8.53,
+      "forwardPE": 8.52,
       "trailingPE": 15.23,
       "priceToBook": 12.8,
       "score": 93,
@@ -203,8 +203,8 @@
       "sector": "Yarı İletken Ekip.",
       "industry": "Semiconductor Equipment & Materials",
       "pos52w": 0.302,
-      "upside12m": 46.56,
-      "targetMean": 1970.61,
+      "upside12m": 46.44,
+      "targetMean": 1968.93,
       "recommendationKey": "strong_buy",
       "numAnalysts": 16,
       "revenueGrowth": 55.2,
@@ -526,8 +526,8 @@
       "sector": "Uzay/Fırlatma",
       "industry": "Aerospace & Defense",
       "pos52w": 0.417,
-      "upside12m": 62.57,
-      "targetMean": 252.23,
+      "upside12m": 63.78,
+      "targetMean": 254.1,
       "recommendationKey": "buy",
       "numAnalysts": 40,
       "revenueGrowth": 161.4,
@@ -811,10 +811,10 @@
       "sector": "Yazılım",
       "industry": "Software - Application",
       "pos52w": 0.071,
-      "upside12m": 83.37,
-      "targetMean": 147.17,
+      "upside12m": 84.13,
+      "targetMean": 147.78,
       "recommendationKey": "strong_buy",
-      "numAnalysts": 46,
+      "numAnalysts": 45,
       "revenueGrowth": 20.5,
       "revenue3yCagr": 22.38,
       "profitMargins": 9.36,
@@ -1134,10 +1134,10 @@
       "sector": "Yazılım",
       "industry": "Software - Application",
       "pos52w": 0.084,
-      "upside12m": 56.34,
-      "targetMean": 244.93,
+      "upside12m": 53.57,
+      "targetMean": 240.59,
       "recommendationKey": "buy",
-      "numAnalysts": 54,
+      "numAnalysts": 53,
       "revenueGrowth": 13.4,
       "revenue3yCagr": 9.82,
       "profitMargins": 21.21,
@@ -1147,7 +1147,7 @@
       "forwardPE": 9.73,
       "trailingPE": 13.96,
       "priceToBook": 3.04,
-      "score": 73,
+      "score": 72,
       "signal": "AL",
       "wtSignal": "AL",
       "wtCrossSignal": "AL",
@@ -1224,8 +1224,8 @@
       "sector": "Tıbbi Cihaz",
       "industry": "Medical Instruments & Supplies",
       "pos52w": 0.398,
-      "upside12m": 11.31,
-      "targetMean": 487.85,
+      "upside12m": 11.49,
+      "targetMean": 488.62,
       "recommendationKey": "buy",
       "numAnalysts": 32,
       "revenueGrowth": 21.7,
@@ -2172,8 +2172,8 @@
       "sector": "Biyoteknoloji",
       "industry": "Biotechnology",
       "pos52w": 0.961,
-      "upside12m": -0.59,
-      "targetMean": 1043.35,
+      "upside12m": -0.53,
+      "targetMean": 1043.98,
       "recommendationKey": "buy",
       "numAnalysts": 27,
       "revenueGrowth": 36.3,
@@ -2563,6 +2563,96 @@
       "report": null
     },
     {
+      "ticker": "V",
+      "price": 447.41,
+      "currency": "USD",
+      "changePct": 1.51,
+      "marketCap": 834106097664,
+      "sector": "Ödeme Sistemleri",
+      "industry": "Credit Services",
+      "pos52w": 1,
+      "upside12m": 3.41,
+      "targetMean": 462.66,
+      "recommendationKey": "strong_buy",
+      "numAnalysts": 38,
+      "revenueGrowth": 13.2,
+      "revenue3yCagr": 12.02,
+      "profitMargins": 51.2,
+      "netDebtToEbitda": 0.28,
+      "fcfMargin": 45.71,
+      "dividendYield": 0.74,
+      "forwardPE": 26.09,
+      "trailingPE": 35.94,
+      "priceToBook": 23.34,
+      "score": 63,
+      "signal": "TUT",
+      "wtSignal": null,
+      "wtCrossSignal": "AL",
+      "stSignal": "AL",
+      "name": "Visa",
+      "indices": [
+        "SPX"
+      ],
+      "hasReport": true,
+      "report": {
+        "asOf": "FY2025 yıllık rapor verilerine dayalı, yaklaşık",
+        "segments": [
+          {
+            "name": "Hizmet geliri (işlem hacmine bağlı)",
+            "sharePct": 36,
+            "note": "Ağ üzerinden geçen toplam ödeme hacmiyle doğrudan orantılı"
+          },
+          {
+            "name": "Veri işleme (yetkilendirme, takas, mutabakat)",
+            "sharePct": 35,
+            "note": "İşlem adedine bağlı, ölçek ekonomisi çok yüksek"
+          },
+          {
+            "name": "Uluslararası işlem",
+            "sharePct": 24,
+            "note": "Sınır ötesi hacim; marjı en yüksek kol, seyahat hacmine duyarlı"
+          },
+          {
+            "name": "Diğer (katma değerli hizmetler)",
+            "sharePct": 5,
+            "note": "Danışmanlık, dolandırıcılık önleme, tokenizasyon"
+          }
+        ],
+        "competitors": [
+          "Mastercard",
+          "American Express",
+          "PayPal",
+          "Block (Square)",
+          "yerel ödeme şemaları (UPI, Pix)"
+        ],
+        "moat": [
+          {
+            "title": "İki taraflı ağ etkisi",
+            "desc": "Kart sahibi kabul edildiği için kartı taşıyor, üye iş yeri kart sahibi olduğu için kabul ediyor; yeni bir ağın her iki tarafı aynı anda ikna etmesi gerektiğinden giriş engeli neredeyse aşılmaz."
+          },
+          {
+            "title": "Sabit maliyetli altyapı üzerinde ölçek",
+            "desc": "Ağ bir kez kurulduktan sonra ek işlemin marjinal maliyeti ihmal edilebilir; hacim büyüdükçe marj genişliyor ve bu, küçük rakiplerin fiyatla rekabet etmesini imkânsız kılıyor."
+          }
+        ],
+        "strengths": [
+          "Net marj ve FCF marjı birlikte çok yüksek — kârın büyük kısmı gerçekten nakde dönüyor",
+          "Nakit bazlı tüketimden karta geçiş eğilimi gelişmekte olan pazarlarda hâlâ sürüyor; yapısal bir büyüme kolu",
+          "Kredi riski taşımıyor: ağ operatörü, kredi veren taraf değil — ekonomik yavaşlamada bankalardan daha korunaklı"
+        ],
+        "risks": [
+          "Değişim ücretleri (interchange) birçok ülkede düzenleyici baskı altında; ücret tavanları doğrudan gelire vurur",
+          "Devlet destekli yerel ödeme şemaları (Hindistan'da UPI, Brezilya'da Pix) kart ağlarını atlayan hacmi büyütüyor",
+          "Sınır ötesi işlem en kârlı kol ve seyahat hacmine duyarlı; küresel bir daralmada orantısız etkilenir"
+        ],
+        "verdict": "Ağ etkisi ve nakde dönüşüm kalitesi, bu şirketi değerlemenin en kolay savunulduğu iş modellerinden biri yapıyor; prim büyük ölçüde hak edilmiş. Asıl risk rekabet değil düzenleme ve devlet eliyle kurulan alternatif raylar — bunlar yavaş hareket eder ama moat'ı doğrudan hedef alır, dolayısıyla tez uzun vadeli ve düzenleyici gündeme bağlıdır.",
+        "revenue3yNote": "Gelir 45.9 Mr$ (son 12 ay, 30.09.2026'da biten dönem); yıllık büyüme %13.2, 3 yıllık bileşik büyüme %12.0 (FY2023→FY2026 yıllık tabloları). Büyüme temposu 3 yıllık ortalamayla uyumlu.",
+        "marginNote": "Net kâr marjı %51.2 (≈ 23.5 Mr$ net kâr); EBITDA marjı %69.4.",
+        "balanceNote": "Net borç 8.9 Mr$ (borç 23.0 Mr$, nakit 14.1 Mr$); Net Borç/EBITDA 0.28x — rahat seviye.",
+        "fcfNote": "FCF 21.0 Mr$, marj %45.7; net kârın %89.3'i nakde dönüyor — güçlü nakde dönüşüm. İşletme nakit akışıyla arasındaki 2.7 Mr$ fark yatırım/capex kalemi."
+      }
+    },
+    {
       "ticker": "META",
       "price": 736.89,
       "currency": "USD",
@@ -2676,96 +2766,6 @@
       ],
       "hasReport": false,
       "report": null
-    },
-    {
-      "ticker": "V",
-      "price": 447.41,
-      "currency": "USD",
-      "changePct": 1.51,
-      "marketCap": 834106097664,
-      "sector": "Ödeme Sistemleri",
-      "industry": "Credit Services",
-      "pos52w": 0.999,
-      "upside12m": 2.94,
-      "targetMean": 460.55,
-      "recommendationKey": "strong_buy",
-      "numAnalysts": 38,
-      "revenueGrowth": 13.2,
-      "revenue3yCagr": 12.02,
-      "profitMargins": 51.2,
-      "netDebtToEbitda": 0.28,
-      "fcfMargin": 45.71,
-      "dividendYield": 0.74,
-      "forwardPE": 26.09,
-      "trailingPE": 35.94,
-      "priceToBook": 23.34,
-      "score": 62,
-      "signal": "TUT",
-      "wtSignal": null,
-      "wtCrossSignal": "AL",
-      "stSignal": "AL",
-      "name": "Visa",
-      "indices": [
-        "SPX"
-      ],
-      "hasReport": true,
-      "report": {
-        "asOf": "FY2025 yıllık rapor verilerine dayalı, yaklaşık",
-        "segments": [
-          {
-            "name": "Hizmet geliri (işlem hacmine bağlı)",
-            "sharePct": 36,
-            "note": "Ağ üzerinden geçen toplam ödeme hacmiyle doğrudan orantılı"
-          },
-          {
-            "name": "Veri işleme (yetkilendirme, takas, mutabakat)",
-            "sharePct": 35,
-            "note": "İşlem adedine bağlı, ölçek ekonomisi çok yüksek"
-          },
-          {
-            "name": "Uluslararası işlem",
-            "sharePct": 24,
-            "note": "Sınır ötesi hacim; marjı en yüksek kol, seyahat hacmine duyarlı"
-          },
-          {
-            "name": "Diğer (katma değerli hizmetler)",
-            "sharePct": 5,
-            "note": "Danışmanlık, dolandırıcılık önleme, tokenizasyon"
-          }
-        ],
-        "competitors": [
-          "Mastercard",
-          "American Express",
-          "PayPal",
-          "Block (Square)",
-          "yerel ödeme şemaları (UPI, Pix)"
-        ],
-        "moat": [
-          {
-            "title": "İki taraflı ağ etkisi",
-            "desc": "Kart sahibi kabul edildiği için kartı taşıyor, üye iş yeri kart sahibi olduğu için kabul ediyor; yeni bir ağın her iki tarafı aynı anda ikna etmesi gerektiğinden giriş engeli neredeyse aşılmaz."
-          },
-          {
-            "title": "Sabit maliyetli altyapı üzerinde ölçek",
-            "desc": "Ağ bir kez kurulduktan sonra ek işlemin marjinal maliyeti ihmal edilebilir; hacim büyüdükçe marj genişliyor ve bu, küçük rakiplerin fiyatla rekabet etmesini imkânsız kılıyor."
-          }
-        ],
-        "strengths": [
-          "Net marj ve FCF marjı birlikte çok yüksek — kârın büyük kısmı gerçekten nakde dönüyor",
-          "Nakit bazlı tüketimden karta geçiş eğilimi gelişmekte olan pazarlarda hâlâ sürüyor; yapısal bir büyüme kolu",
-          "Kredi riski taşımıyor: ağ operatörü, kredi veren taraf değil — ekonomik yavaşlamada bankalardan daha korunaklı"
-        ],
-        "risks": [
-          "Değişim ücretleri (interchange) birçok ülkede düzenleyici baskı altında; ücret tavanları doğrudan gelire vurur",
-          "Devlet destekli yerel ödeme şemaları (Hindistan'da UPI, Brezilya'da Pix) kart ağlarını atlayan hacmi büyütüyor",
-          "Sınır ötesi işlem en kârlı kol ve seyahat hacmine duyarlı; küresel bir daralmada orantısız etkilenir"
-        ],
-        "verdict": "Ağ etkisi ve nakde dönüşüm kalitesi, bu şirketi değerlemenin en kolay savunulduğu iş modellerinden biri yapıyor; prim büyük ölçüde hak edilmiş. Asıl risk rekabet değil düzenleme ve devlet eliyle kurulan alternatif raylar — bunlar yavaş hareket eder ama moat'ı doğrudan hedef alır, dolayısıyla tez uzun vadeli ve düzenleyici gündeme bağlıdır.",
-        "revenue3yNote": "Gelir 45.9 Mr$ (son 12 ay, 30.09.2026'da biten dönem); yıllık büyüme %13.2, 3 yıllık bileşik büyüme %12.0 (FY2023→FY2026 yıllık tabloları). Büyüme temposu 3 yıllık ortalamayla uyumlu.",
-        "marginNote": "Net kâr marjı %51.2 (≈ 23.5 Mr$ net kâr); EBITDA marjı %69.4.",
-        "balanceNote": "Net borç 8.9 Mr$ (borç 23.0 Mr$, nakit 14.1 Mr$); Net Borç/EBITDA 0.28x — rahat seviye.",
-        "fcfNote": "FCF 21.0 Mr$, marj %45.7; net kârın %89.3'i nakde dönüyor — güçlü nakde dönüşüm. İşletme nakit akışıyla arasındaki 2.7 Mr$ fark yatırım/capex kalemi."
-      }
     },
     {
       "ticker": "C",
@@ -4637,8 +4637,8 @@
       "sector": "Otelcilik",
       "industry": "Lodging",
       "pos52w": 0.748,
-      "upside12m": 5.75,
-      "targetMean": 426.65,
+      "upside12m": 6.13,
+      "targetMean": 428.19,
       "recommendationKey": "buy",
       "numAnalysts": 26,
       "revenueGrowth": 11.3,
@@ -4647,7 +4647,7 @@
       "netDebtToEbitda": 3.49,
       "fcfMargin": 34.91,
       "dividendYield": 0.73,
-      "forwardPE": 29.77,
+      "forwardPE": 29.73,
       "trailingPE": 40.22,
       "priceToBook": null,
       "score": 52,
@@ -5521,7 +5521,7 @@
       "fcfMargin": 12.04,
       "dividendYield": 0.57,
       "forwardPE": 38.54,
-      "trailingPE": 42.12,
+      "trailingPE": 41.16,
       "priceToBook": 21.24,
       "score": 47,
       "signal": "TUT",
@@ -6095,8 +6095,8 @@
       "fcfMargin": 13.48,
       "dividendYield": 0.92,
       "forwardPE": 36.51,
-      "trailingPE": 45.03,
-      "priceToBook": 17.53,
+      "trailingPE": 43.74,
+      "priceToBook": 18,
       "score": 44,
       "signal": "İZLE",
       "wtSignal": null,
@@ -6673,40 +6673,6 @@
       "report": null
     },
     {
-      "ticker": "AXON",
-      "price": 440.53,
-      "currency": "USD",
-      "changePct": 3.92,
-      "marketCap": 35873554432,
-      "sector": "Kamu Güvenliği Tekn.",
-      "industry": "Aerospace & Defense",
-      "pos52w": 0.402,
-      "upside12m": 18.46,
-      "targetMean": 521.85,
-      "recommendationKey": "buy",
-      "numAnalysts": 20,
-      "revenueGrowth": 27.9,
-      "revenue3yCagr": 32.68,
-      "profitMargins": 7.57,
-      "netDebtToEbitda": 7.59,
-      "fcfMargin": 1.93,
-      "dividendYield": 0,
-      "forwardPE": 47.21,
-      "trailingPE": 146.36,
-      "priceToBook": 9.53,
-      "score": 41,
-      "signal": "İZLE",
-      "wtSignal": null,
-      "wtCrossSignal": "AL",
-      "stSignal": "AL",
-      "name": "Axon Enterprise",
-      "indices": [
-        "NDX"
-      ],
-      "hasReport": false,
-      "report": null
-    },
-    {
       "ticker": "ORLY",
       "price": 89.67,
       "currency": "USD",
@@ -6983,6 +6949,40 @@
       "name": "General Dynamics",
       "indices": [
         "SPX"
+      ],
+      "hasReport": false,
+      "report": null
+    },
+    {
+      "ticker": "AXON",
+      "price": 440.53,
+      "currency": "USD",
+      "changePct": 3.92,
+      "marketCap": 35873554432,
+      "sector": "Kamu Güvenliği Tekn.",
+      "industry": "Aerospace & Defense",
+      "pos52w": 0.402,
+      "upside12m": 18.23,
+      "targetMean": 520.85,
+      "recommendationKey": "buy",
+      "numAnalysts": 20,
+      "revenueGrowth": 27.9,
+      "revenue3yCagr": 32.68,
+      "profitMargins": 7.57,
+      "netDebtToEbitda": 7.59,
+      "fcfMargin": 1.93,
+      "dividendYield": 0,
+      "forwardPE": 47.38,
+      "trailingPE": 146.36,
+      "priceToBook": 9.53,
+      "score": 40,
+      "signal": "İZLE",
+      "wtSignal": null,
+      "wtCrossSignal": "AL",
+      "stSignal": "AL",
+      "name": "Axon Enterprise",
+      "indices": [
+        "NDX"
       ],
       "hasReport": false,
       "report": null
@@ -8852,8 +8852,8 @@
       "sector": "İçecek Şişeleme",
       "industry": "Beverages - Non-Alcoholic",
       "pos52w": 0.825,
-      "upside12m": 1.72,
-      "targetMean": 118.32,
+      "upside12m": 1.62,
+      "targetMean": 118.21,
       "recommendationKey": "buy",
       "numAnalysts": 12,
       "revenueGrowth": 4.4,
@@ -8886,8 +8886,8 @@
       "sector": "Altyapı/İnşaat",
       "industry": "Engineering & Construction",
       "pos52w": 0.546,
-      "upside12m": 7.68,
-      "targetMean": 67.44,
+      "upside12m": 7.57,
+      "targetMean": 67.37,
       "recommendationKey": "hold",
       "numAnalysts": 3,
       "revenueGrowth": 5.2,
