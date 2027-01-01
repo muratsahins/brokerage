@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T17:21:05.742Z",
+  "updatedAt": "2027-01-01T23:33:08.196Z",
   "source": "github-actions",
   "count": 104,
   "withAnalyst": 57,
@@ -1100,14 +1100,14 @@
       "changePct": 2.09,
       "momentum1m": -6.16,
       "pos52w": 0.045,
-      "exp1m": 6.28,
-      "exp3m": 20.06,
-      "upside12m": 107.77,
-      "targetMean": 121.96,
-      "targetHigh": 208,
+      "exp1m": 5.7,
+      "exp3m": 18.09,
+      "upside12m": 94.45,
+      "targetMean": 114.14,
+      "targetHigh": 152,
       "targetLow": 82,
       "recommendationKey": "buy",
-      "numAnalysts": 12,
+      "numAnalysts": 11,
       "forwardPE": 14.24,
       "revenueGrowth": -13.9,
       "score": 77,
@@ -2051,10 +2051,11 @@
       "sector": "Kıymetli Maden",
       "bist": null,
       "kind": "metal",
-      "buyPrice": 2415.25,
-      "sellPrice": 2415.25,
-      "tryPerGram": 2415.25,
-      "tryPerGramSource": "altin.in"
+      "buyPrice": 2414.18,
+      "sellPrice": 2414.18,
+      "tryPerGram": 2414.18,
+      "tryPerGramSource": "altin.in",
+      "usdTry": 51.6922
     },
     {
       "symbol": "OBAMS.IS",
@@ -2150,7 +2151,10 @@
       "name": "Paladyum",
       "sector": "Kıymetli Maden",
       "bist": null,
-      "kind": "metal"
+      "kind": "metal",
+      "tryPerGram": 1582.17,
+      "tryPerGramSource": "spot",
+      "usdTry": 51.6922
     },
     {
       "symbol": "SARKY.IS",
@@ -2471,10 +2475,11 @@
       "sector": "Kıymetli Maden",
       "bist": null,
       "kind": "metal",
-      "buyPrice": 70.48,
-      "sellPrice": 70.48,
-      "tryPerGram": 70.48,
-      "tryPerGramSource": "altin.in"
+      "buyPrice": 70.45,
+      "sellPrice": 70.45,
+      "tryPerGram": 70.45,
+      "tryPerGramSource": "altin.in",
+      "usdTry": 51.6922
     },
     {
       "symbol": "GC=F",
@@ -2507,10 +2512,11 @@
       "sector": "Kıymetli Maden",
       "bist": null,
       "kind": "metal",
-      "buyPrice": 5926,
-      "sellPrice": 5968,
-      "tryPerGram": 5968,
-      "tryPerGramSource": "altin.in"
+      "buyPrice": 5923.99,
+      "sellPrice": 5966,
+      "tryPerGram": 5966,
+      "tryPerGramSource": "altin.in",
+      "usdTry": 51.6922
     },
     {
       "symbol": "SASA.IS",
